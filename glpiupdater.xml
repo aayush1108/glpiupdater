@@ -1,0 +1,14 @@
+<root>
+   <name>GLPI Updater</name>
+   <key>glpiupdater</key>
+   <state>stable</state>
+   <description>
+      <short><en>Check for new GLPI releases and upgrade GLPI with backup and automatic rollback.</en></short>
+      <long><en>Checks the GitHub releases of GLPI, verifies the archive SHA-256, backs up the database and code, switches the code base, runs the database migration and rolls back automatically on failure. Web UI, CLI commands and an optional daily auto-upgrade for bugfix releases.</en></long>
+   </description>
+   <license>GPL v3+</license>
+   <versions>
+      <version><num>1.0.0</num><compatibility>~11.0.0</compatibility><compatibility>~12.0.0</compatibility></version>
+   </versions>
+   <langs><lang>en_GB</lang></langs>
+</root>
